@@ -1,3 +1,5 @@
+> **Discontinued:** this is PowMCP's contribution fork, archived for history. PowMCP's hosted service was discontinued on 2026-12-08.
+
 # Awesome MCP Servers ![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)
 
 [![Website](https://img.shields.io/badge/Website-tensorblock.co-blue?logo=google-chrome&logoColor=white)](https://tensorblock.co)
